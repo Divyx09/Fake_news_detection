@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+motor
+pydantic-settings
+python-dotenv
+scikit-learn
+joblib
+nltk
+transformers
+torch
+PyJWT
+passlib
+python-multipart
